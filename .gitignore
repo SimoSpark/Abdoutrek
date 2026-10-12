@@ -1,1 +1,5 @@
 .claude/
+node_modules/
+
+# Photos originales (lourdes, non utilisées par le site)
+Abdoutrek/photos/
