@@ -2,1577 +2,603 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kasbah Abdou — Vallée des Roses, Kelaat M'Gouna</title>
-<meta name="description" content="Kasbah Abdou, votre maison d'hôtes authentique au cœur de la Vallée des Roses à Kelaat M'Gouna. Hospitalité berbère, cuisine maison, chambres traditionnelles.">
-<meta name="keywords" content="kasbah, kelaat mgouna, vallée des roses, maroc, hébergement, hôtel berbère, rose valley morocco">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasbah Abdou – Maison d’hôtes à Kelaat M’Gouna, Vallée des Roses</title>
+<meta name="description" content="Kasbah Abdou, maison d’hôtes familiale en pisé à Tizi Aït Ridi, près de Kelaat M’Gouna, dans la Vallée des Roses (Maroc). Hébergement, cuisine marocaine et excursions guidées avec Abdou Trek.">
+<link rel="canonical" href="https://abdoutrek.vercel.app/">
+<meta name="theme-color" content="#B85F43">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- Open Graph / réseaux sociaux -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Kasbah Abdou · Abdou Trek">
+<meta property="og:title" content="Kasbah Abdou – Une maison authentique au cœur de la Vallée des Roses">
+<meta property="og:description" content="Séjournez dans une kasbah familiale près de Kelaat M’Gouna et partez à la découverte de la Vallée des Roses et de l’Atlas avec Abdou Trek.">
+<meta property="og:url" content="https://abdoutrek.vercel.app/">
+<meta property="og:image" content="https://abdoutrek.vercel.app/images/og-kasbah-abdou.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Façade en pisé de la Kasbah Abdou et sa porte bleue">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root {
-  --terracotta: #C1440E;
-  --terracotta-light: #E8722A;
-  --terracotta-dark: #8B3010;
-  --sand: #E8B87A;
-  --sand-light: #F5E4C3;
-  --sand-pale: #FAF4E8;
-  --brown: #6B3F1F;
-  --brown-dark: #3E2210;
-  --cream: #F5ECD7;
-  --cream-deep: #EDE0C4;
-  --cobalt: #2E6FBF;
-  --cobalt-light: #4A8FDF;
-  --cobalt-dark: #1A4F8F;
-  --rose: #B85C78;
-  --rose-light: #D47A96;
-  --night: #1C1C1A;
-  --night-soft: #2A2A28;
-  --white: #FEFCF8;
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --font-ui: 'Raleway', sans-serif;
-  --ease-luxury: cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-}
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/kasbah/facade-kasbah-abdou-1440.webp" imagesrcset="images/kasbah/facade-kasbah-abdou-960.webp 960w, images/kasbah/facade-kasbah-abdou-1440.webp 1440w" imagesizes="100vw">
+<link rel="stylesheet" href="css/styles.css">
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; overflow-x: hidden; }
-
-body {
-  font-family: var(--font-ui);
-  background: var(--white);
-  color: var(--night);
-  overflow-x: hidden;
-  cursor: default;
-}
-
-/* ─── SCROLLBAR ─── */
-::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: var(--cream); }
-::-webkit-scrollbar-thumb { background: var(--terracotta); border-radius: 2px; }
-
-/* ─── SELECTION ─── */
-::selection { background: var(--terracotta); color: white; }
-
-/* ─── NAVBAR ─── */
-#navbar {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-  padding: 1.5rem 3rem;
-  display: flex; align-items: center; justify-content: space-between;
-  transition: all 0.5s var(--ease-luxury);
-}
-#navbar.scrolled {
-  background: rgba(250, 244, 232, 0.97);
-  backdrop-filter: blur(12px);
-  padding: 1rem 3rem;
-  box-shadow: 0 1px 0 rgba(193,68,14,0.12);
-}
-.nav-logo {
-  font-family: var(--font-display);
-  font-size: 1.4rem;
-  font-weight: 500;
-  color: white;
-  text-decoration: none;
-  letter-spacing: 0.05em;
-  transition: color 0.4s;
-}
-#navbar.scrolled .nav-logo { color: var(--brown); }
-.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
-.nav-links a {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.85);
-  text-decoration: none;
-  transition: color 0.3s;
-}
-#navbar.scrolled .nav-links a { color: var(--brown); }
-.nav-links a:hover { color: var(--terracotta) !important; }
-.nav-cta {
-  background: var(--terracotta) !important;
-  color: white !important;
-  padding: 0.55rem 1.4rem !important;
-  border-radius: 2px;
-  transition: background 0.3s, transform 0.2s !important;
-  font-weight: 600 !important;
-}
-.nav-cta:hover { background: var(--terracotta-dark) !important; transform: translateY(-1px); }
-.nav-hamburger { display: none; background: none; border: none; cursor: pointer; flex-direction: column; gap: 5px; }
-.nav-hamburger span { display: block; width: 24px; height: 1.5px; background: white; transition: all 0.3s; }
-#navbar.scrolled .nav-hamburger span { background: var(--brown); }
-
-/* ─── HERO ─── */
-#hero {
-  position: relative; height: 100vh; min-height: 600px;
-  display: flex; align-items: center; justify-content: center;
-  overflow: hidden;
-}
-.hero-bg {
-  position: absolute; inset: 0;
-  background: url('/photos/20260526_200258.png') center/cover no-repeat;
-  transform: scale(1.08);
-  transition: transform 12s ease-out;
-}
-.hero-bg.loaded { transform: scale(1); }
-.hero-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(28,28,26,0.25) 0%,
-    rgba(107,63,31,0.35) 40%,
-    rgba(28,28,26,0.75) 100%
-  );
-}
-/* Moroccan pattern overlay */
-.hero-pattern {
-  position: absolute; inset: 0; opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M30 0L60 30L30 60L0 30z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-}
-.hero-content {
-  position: relative; z-index: 2;
-  text-align: center; color: white;
-  padding: 0 1.5rem;
-  max-width: 800px;
-}
-.hero-eyebrow {
-  font-family: var(--font-ui);
-  font-size: 0.65rem;
-  font-weight: 500;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--sand);
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeUp 1s var(--ease-luxury) 0.3s forwards;
-  margin-bottom: 1.2rem;
-  display: flex; align-items: center; justify-content: center; gap: 1rem;
-}
-.hero-eyebrow::before,
-.hero-eyebrow::after {
-  content: ''; display: block; width: 40px; height: 1px;
-  background: var(--sand); opacity: 0.6;
-}
-.hero-title {
-  font-family: var(--font-display);
-  font-size: clamp(3rem, 8vw, 6.5rem);
-  font-weight: 300;
-  line-height: 1.05;
-  letter-spacing: 0.02em;
-  color: white;
-  opacity: 0;
-  transform: translateY(30px);
-  animation: fadeUp 1.2s var(--ease-luxury) 0.5s forwards;
-  margin-bottom: 1rem;
-}
-.hero-title em {
-  font-style: italic;
-  color: var(--sand);
-}
-.hero-subtitle {
-  font-family: var(--font-display);
-  font-size: clamp(1rem, 2.5vw, 1.4rem);
-  font-weight: 300;
-  font-style: italic;
-  color: rgba(255,255,255,0.8);
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeUp 1s var(--ease-luxury) 0.8s forwards;
-  margin-bottom: 2.5rem;
-  letter-spacing: 0.04em;
-}
-.hero-cta-group {
-  display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeUp 1s var(--ease-luxury) 1s forwards;
-}
-.btn-primary {
-  display: inline-block;
-  background: var(--terracotta);
-  color: white;
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  text-decoration: none;
-  padding: 1rem 2.5rem;
-  border-radius: 2px;
-  transition: all 0.35s var(--ease-luxury);
-  position: relative; overflow: hidden;
-}
-.btn-primary::after {
-  content: ''; position: absolute; inset: 0;
-  background: var(--terracotta-dark);
-  transform: scaleX(0); transform-origin: right;
-  transition: transform 0.35s var(--ease-luxury);
-  z-index: -1;
-}
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(193,68,14,0.35); }
-.btn-primary:hover::after { transform: scaleX(1); transform-origin: left; }
-.btn-secondary {
-  display: inline-block;
-  background: transparent;
-  color: white;
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  text-decoration: none;
-  padding: 1rem 2.5rem;
-  border: 1px solid rgba(255,255,255,0.5);
-  border-radius: 2px;
-  transition: all 0.35s var(--ease-luxury);
-}
-.btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; transform: translateY(-2px); }
-.hero-scroll {
-  position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
-  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
-  color: rgba(255,255,255,0.6);
-  font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase;
-  animation: pulse 2.5s ease-in-out infinite;
-  cursor: pointer;
-  z-index: 2;
-}
-.scroll-line {
-  width: 1px; height: 50px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.6) 0%, transparent 100%);
-  animation: scrollLine 2.5s ease-in-out infinite;
-}
-
-/* ─── SECTIONS SHARED ─── */
-section { position: relative; }
-.section-label {
-  font-family: var(--font-ui);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  margin-bottom: 1rem;
-  display: flex; align-items: center; gap: 0.75rem;
-}
-.section-label::after {
-  content: ''; display: block; width: 30px; height: 1px;
-  background: var(--terracotta); opacity: 0.5;
-}
-.section-title-main {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 4vw, 3.5rem);
-  font-weight: 400;
-  line-height: 1.15;
-  color: var(--brown-dark);
-  margin-bottom: 1.5rem;
-}
-.section-title-main em { color: var(--terracotta); font-style: italic; }
-
-/* ─── REVEAL ANIMATIONS ─── */
-.reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.9s var(--ease-luxury), transform 0.9s var(--ease-luxury);
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: 0.1s; }
-.reveal-delay-2 { transition-delay: 0.2s; }
-.reveal-delay-3 { transition-delay: 0.3s; }
-.reveal-delay-4 { transition-delay: 0.4s; }
-.reveal-left {
-  opacity: 0; transform: translateX(-40px);
-  transition: opacity 0.9s var(--ease-luxury), transform 0.9s var(--ease-luxury);
-}
-.reveal-left.visible { opacity: 1; transform: translateX(0); }
-.reveal-right {
-  opacity: 0; transform: translateX(40px);
-  transition: opacity 0.9s var(--ease-luxury), transform 0.9s var(--ease-luxury);
-}
-.reveal-right.visible { opacity: 1; transform: translateX(0); }
-
-/* ─── ABOUT ─── */
-#about {
-  padding: 8rem 0;
-  background: var(--white);
-  overflow: hidden;
-}
-.about-container {
-  max-width: 1200px; margin: 0 auto; padding: 0 3rem;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;
-}
-.about-images {
-  position: relative; height: 560px;
-}
-.about-img-main {
-  position: absolute; top: 0; left: 0;
-  width: 75%; height: 80%;
-  object-fit: cover;
-  border-radius: 2px;
-  box-shadow: 24px 24px 0 var(--cream-deep);
-}
-.about-img-secondary {
-  position: absolute; bottom: 0; right: 0;
-  width: 55%; height: 50%;
-  object-fit: cover;
-  border-radius: 2px;
-  border: 6px solid white;
-  box-shadow: 0 8px 32px rgba(107,63,31,0.15);
-}
-.about-badge {
-  position: absolute; top: 45%; left: 60%;
-  background: var(--terracotta);
-  color: white;
-  width: 100px; height: 100px;
-  border-radius: 50%;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  font-family: var(--font-display);
-  font-size: 1.8rem; font-weight: 500;
-  line-height: 1;
-  box-shadow: 0 8px 24px rgba(193,68,14,0.35);
-  z-index: 2;
-}
-.about-badge span { font-family: var(--font-ui); font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.8; margin-top: 3px; }
-.about-text p {
-  font-size: 1rem;
-  line-height: 1.85;
-  color: #4A3728;
-  margin-bottom: 1.2rem;
-}
-.about-text .lead {
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--brown);
-  line-height: 1.6;
-}
-.about-quote {
-  margin: 2rem 0;
-  padding: 1.5rem 2rem;
-  border-left: 3px solid var(--terracotta);
-  background: var(--sand-pale);
-  border-radius: 0 4px 4px 0;
-}
-.about-quote p {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-style: italic;
-  color: var(--brown);
-  margin: 0;
-}
-.about-quote cite {
-  font-family: var(--font-ui);
-  font-size: 0.65rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-  display: block; margin-top: 0.5rem;
-  font-style: normal;
-}
-.about-details {
-  display: flex; gap: 2rem; margin-top: 2rem;
-}
-.about-detail {
-  text-align: center;
-}
-.about-detail .number {
-  font-family: var(--font-display);
-  font-size: 2.5rem; font-weight: 300;
-  color: var(--terracotta); line-height: 1;
-}
-.about-detail .label {
-  font-size: 0.65rem; letter-spacing: 0.15em;
-  text-transform: uppercase; color: var(--brown);
-  opacity: 0.7; margin-top: 0.25rem;
-}
-
-/* ─── ROOMS ─── */
-#rooms {
-  padding: 8rem 0;
-  background: var(--sand-pale);
-}
-.rooms-container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
-.rooms-header { text-align: center; max-width: 600px; margin: 0 auto 4rem; }
-.rooms-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
-}
-.room-card {
-  position: relative; overflow: hidden;
-  cursor: pointer;
-  aspect-ratio: 3/4;
-}
-.room-card:first-child { grid-row: span 1; aspect-ratio: unset; }
-.room-card-inner {
-  position: relative; height: 100%; min-height: 380px;
-  overflow: hidden;
-}
-.room-img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  transition: transform 0.8s var(--ease-luxury);
-}
-.room-card:hover .room-img { transform: scale(1.06); }
-.room-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, transparent 30%, rgba(28,28,26,0.85) 100%);
-  display: flex; flex-direction: column; justify-content: flex-end;
-  padding: 1.5rem;
-  transition: all 0.5s var(--ease-luxury);
-}
-.room-tag {
-  font-family: var(--font-ui);
-  font-size: 0.6rem; font-weight: 600;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--sand); background: var(--terracotta);
-  padding: 0.3rem 0.7rem; border-radius: 1px;
-  display: inline-block; margin-bottom: 0.6rem; width: fit-content;
-}
-.room-name {
-  font-family: var(--font-display);
-  font-size: 1.6rem; font-weight: 400;
-  color: white; margin-bottom: 0.4rem;
-}
-.room-desc {
-  font-size: 0.8rem; color: rgba(255,255,255,0.7);
-  line-height: 1.6; max-height: 0; overflow: hidden;
-  transition: max-height 0.5s var(--ease-luxury);
-}
-.room-card:hover .room-desc { max-height: 80px; }
-.room-amenities {
-  display: flex; gap: 0.75rem; margin-top: 0.75rem;
-  flex-wrap: wrap;
-}
-.room-amenity {
-  font-size: 0.65rem; color: rgba(255,255,255,0.6);
-  display: flex; align-items: center; gap: 0.3rem;
-}
-.room-amenity::before { content: '◆'; font-size: 0.4rem; color: var(--sand); }
-
-/* ─── SEPARATOR ─── */
-.separator {
-  display: flex; align-items: center; justify-content: center;
-  padding: 0.5rem 0;
-  gap: 1.5rem;
-  color: var(--sand);
-}
-.sep-line { flex: 1; max-width: 120px; height: 1px; background: var(--cream-deep); }
-.sep-icon {
-  font-size: 1.2rem; color: var(--terracotta); opacity: 0.4;
-  display: flex; gap: 0.4rem;
-}
-.sep-diamond { width: 6px; height: 6px; background: var(--terracotta); opacity: 0.3; transform: rotate(45deg); }
-
-/* ─── GALLERY ─── */
-#gallery {
-  padding: 8rem 0;
-  background: var(--night);
-}
-.gallery-container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
-.gallery-header { text-align: center; margin-bottom: 3rem; }
-.gallery-header .section-label { justify-content: center; }
-.gallery-header .section-label::after { display: none; }
-.gallery-header .section-label::before { content: ''; display: block; width: 30px; height: 1px; background: var(--terracotta); opacity: 0.5; }
-.gallery-header .section-title-main { color: var(--sand-light); }
-.gallery-masonry {
-  columns: 3;
-  column-gap: 6px;
-}
-.gallery-item {
-  break-inside: avoid;
-  margin-bottom: 6px;
-  overflow: hidden;
-  cursor: pointer;
-  position: relative;
-}
-.gallery-item img {
-  width: 100%; display: block;
-  transition: transform 0.6s var(--ease-luxury);
-  filter: brightness(0.9);
-}
-.gallery-item:hover img { transform: scale(1.04); filter: brightness(1); }
-.gallery-item-overlay {
-  position: absolute; inset: 0;
-  background: rgba(193,68,14,0.0);
-  display: flex; align-items: center; justify-content: center;
-  transition: background 0.4s;
-}
-.gallery-item:hover .gallery-item-overlay { background: rgba(193,68,14,0.15); }
-.gallery-zoom {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: rgba(255,255,255,0.9);
-  display: flex; align-items: center; justify-content: center;
-  opacity: 0; transform: scale(0.5);
-  transition: all 0.35s var(--ease-spring);
-  font-size: 1.2rem; color: var(--terracotta);
-}
-.gallery-item:hover .gallery-zoom { opacity: 1; transform: scale(1); }
-
-/* ─── LIGHTBOX ─── */
-#lightbox {
-  display: none; position: fixed; inset: 0; z-index: 2000;
-  background: rgba(28,28,26,0.96);
-  align-items: center; justify-content: center;
-  backdrop-filter: blur(8px);
-}
-#lightbox.open { display: flex; }
-.lightbox-img {
-  max-width: 90vw; max-height: 85vh;
-  object-fit: contain;
-  border-radius: 2px;
-  animation: lightboxIn 0.4s var(--ease-luxury);
-}
-.lightbox-close {
-  position: absolute; top: 2rem; right: 2rem;
-  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
-  color: white; width: 44px; height: 44px; border-radius: 50%;
-  font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center;
-  transition: all 0.3s;
-}
-.lightbox-close:hover { background: var(--terracotta); border-color: var(--terracotta); }
-.lightbox-nav {
-  position: absolute; top: 50%; transform: translateY(-50%);
-  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
-  color: white; width: 52px; height: 52px; border-radius: 50%;
-  font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center;
-  transition: all 0.3s;
-}
-.lightbox-nav:hover { background: var(--terracotta); }
-.lightbox-prev { left: 2rem; }
-.lightbox-next { right: 2rem; }
-.lightbox-caption {
-  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
-  font-family: var(--font-display); font-size: 1rem; font-style: italic;
-  color: rgba(255,255,255,0.6); text-align: center;
-}
-
-/* ─── EXPERIENCES ─── */
-#experiences {
-  padding: 8rem 0;
-  background: var(--white);
-}
-.exp-container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
-.exp-header { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: end; margin-bottom: 4rem; }
-.exp-header-right p {
-  font-size: 1rem; line-height: 1.8; color: #4A3728;
-}
-.exp-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: auto auto;
-  gap: 1.5px;
-}
-.exp-card {
-  position: relative; overflow: hidden;
-  min-height: 300px;
-}
-.exp-card:first-child { grid-column: span 1; min-height: 420px; }
-.exp-img {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.8s var(--ease-luxury);
-}
-.exp-card:hover .exp-img { transform: scale(1.06); }
-.exp-tint {
-  position: absolute; inset: 0;
-  transition: opacity 0.5s;
-}
-.exp-card:hover .exp-tint { opacity: 0.85; }
-.exp-content {
-  position: absolute; inset: 0;
-  padding: 2rem;
-  display: flex; flex-direction: column; justify-content: flex-end;
-}
-.exp-icon {
-  font-size: 2rem; margin-bottom: 0.75rem;
-  transform: translateY(10px);
-  transition: transform 0.5s var(--ease-luxury);
-}
-.exp-card:hover .exp-icon { transform: translateY(0); }
-.exp-name {
-  font-family: var(--font-display);
-  font-size: 1.6rem; font-weight: 400;
-  color: white; margin-bottom: 0.5rem;
-}
-.exp-text {
-  font-size: 0.85rem; color: rgba(255,255,255,0.8);
-  line-height: 1.7; max-height: 0; overflow: hidden;
-  transition: max-height 0.5s var(--ease-luxury);
-}
-.exp-card:hover .exp-text { max-height: 100px; }
-
-/* ─── WHY US ─── */
-#why {
-  padding: 8rem 0;
-  background: var(--sand-pale);
-  overflow: hidden;
-}
-.why-container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
-.why-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
-  background: var(--cream-deep); margin-top: 4rem;
-}
-.why-item {
-  background: var(--white);
-  padding: 3rem 2.5rem;
-  transition: all 0.4s var(--ease-luxury);
-  position: relative; overflow: hidden;
-}
-.why-item::after {
-  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
-  height: 3px; background: var(--terracotta);
-  transform: scaleX(0); transform-origin: left;
-  transition: transform 0.5s var(--ease-luxury);
-}
-.why-item:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(107,63,31,0.12); }
-.why-item:hover::after { transform: scaleX(1); }
-.why-icon {
-  font-size: 2.5rem; margin-bottom: 1.5rem; display: block;
-}
-.why-title {
-  font-family: var(--font-display);
-  font-size: 1.4rem; font-weight: 400;
-  color: var(--brown-dark); margin-bottom: 0.75rem;
-}
-.why-desc { font-size: 0.9rem; line-height: 1.75; color: #5A4030; }
-
-/* ─── TESTIMONIALS ─── */
-#testimonials {
-  padding: 8rem 0;
-  background: var(--night);
-  overflow: hidden;
-}
-.test-container { max-width: 1200px; margin: 0 auto; padding: 0 3rem; }
-.test-header { text-align: center; margin-bottom: 4rem; }
-.test-header .section-title-main { color: var(--sand-light); }
-.test-header .section-label { justify-content: center; }
-.test-header .section-label::after { display: none; }
-.test-header .section-label::before { content: ''; display: block; width: 30px; height: 1px; background: var(--terracotta); opacity: 0.5; }
-.test-track-wrapper { overflow: hidden; position: relative; }
-.test-track {
-  display: flex; gap: 1.5rem;
-  animation: scrollLeft 30s linear infinite;
-}
-.test-track:hover { animation-play-state: paused; }
-.test-card {
-  min-width: 340px; max-width: 340px;
-  background: var(--night-soft);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 2px;
-  padding: 2rem;
-  flex-shrink: 0;
-}
-.test-stars { color: var(--sand); font-size: 0.8rem; letter-spacing: 0.15em; margin-bottom: 1rem; }
-.test-text {
-  font-family: var(--font-display);
-  font-size: 1.05rem; font-style: italic; font-weight: 300;
-  line-height: 1.7; color: rgba(255,255,255,0.85);
-  margin-bottom: 1.5rem;
-}
-.test-author {
-  display: flex; align-items: center; gap: 0.75rem;
-}
-.test-avatar {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: var(--terracotta);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-display); font-size: 1rem;
-  color: white; font-weight: 500;
-}
-.test-info { flex: 1; }
-.test-name { font-size: 0.85rem; font-weight: 500; color: white; }
-.test-origin { font-size: 0.7rem; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; text-transform: uppercase; }
-.test-platform {
-  font-size: 0.65rem; color: var(--cobalt-light);
-  letter-spacing: 0.1em; text-transform: uppercase;
-}
-
-/* ─── BOOKING ─── */
-#booking {
-  padding: 8rem 0;
-  background: var(--terracotta);
-  position: relative; overflow: hidden;
-}
-.booking-pattern {
-  position: absolute; inset: 0; opacity: 0.05;
-  background-image: repeating-linear-gradient(
-    45deg,
-    white 0, white 1px,
-    transparent 0, transparent 50%
-  );
-  background-size: 20px 20px;
-}
-.booking-container {
-  max-width: 700px; margin: 0 auto; padding: 0 3rem;
-  text-align: center; position: relative; z-index: 1;
-}
-.booking-eyebrow {
-  font-family: var(--font-ui); font-size: 0.65rem;
-  letter-spacing: 0.3em; text-transform: uppercase;
-  color: rgba(255,255,255,0.7); margin-bottom: 1rem;
-}
-.booking-title {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 300; color: white; line-height: 1.1;
-  margin-bottom: 1.5rem;
-}
-.booking-title em { font-style: italic; color: var(--sand); }
-.booking-desc {
-  font-size: 1rem; color: rgba(255,255,255,0.8);
-  line-height: 1.8; margin-bottom: 3rem; max-width: 500px; margin-left: auto; margin-right: auto;
-}
-.booking-cta {
-  display: inline-block;
-  background: white; color: var(--terracotta);
-  font-family: var(--font-ui); font-size: 0.75rem;
-  font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
-  text-decoration: none; padding: 1.1rem 3rem;
-  border-radius: 2px;
-  transition: all 0.35s var(--ease-luxury);
-  margin-bottom: 1.5rem; display: block; max-width: 320px; margin: 0 auto 1.5rem;
-}
-.booking-cta:hover { background: var(--sand-light); transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
-.booking-note {
-  font-size: 0.75rem; color: rgba(255,255,255,0.55);
-  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
-}
-
-/* ─── CONTACT ─── */
-#contact {
-  padding: 8rem 0;
-  background: var(--white);
-}
-.contact-container {
-  max-width: 1200px; margin: 0 auto; padding: 0 3rem;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 6rem;
-}
-.contact-info { }
-.contact-desc {
-  font-size: 1rem; line-height: 1.8; color: #4A3728;
-  margin-bottom: 2.5rem;
-}
-.contact-item {
-  display: flex; align-items: flex-start; gap: 1rem;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--cream-deep);
-}
-.contact-item:last-child { border-bottom: none; }
-.contact-icon {
-  width: 44px; height: 44px;
-  background: var(--sand-pale);
-  border-radius: 2px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.2rem; flex-shrink: 0;
-}
-.contact-label {
-  font-family: var(--font-ui); font-size: 0.6rem;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--terracotta); margin-bottom: 0.2rem;
-}
-.contact-value {
-  font-size: 0.95rem; color: var(--brown-dark); font-weight: 500;
-  text-decoration: none;
-}
-.contact-value:hover { color: var(--terracotta); }
-.contact-map {
-  border-radius: 2px; overflow: hidden;
-  height: 100%; min-height: 400px;
-  background: var(--cream-deep);
-  position: relative;
-}
-.contact-map iframe {
-  width: 100%; height: 100%; border: none;
-  min-height: 400px;
-}
-.map-placeholder {
-  position: absolute; inset: 0;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  background: var(--cream);
-  gap: 0.75rem;
-}
-.map-placeholder .map-icon { font-size: 2.5rem; }
-.map-placeholder p { font-size: 0.8rem; color: var(--brown); text-align: center; max-width: 200px; }
-
-/* ─── FOOTER ─── */
-footer {
-  background: var(--night);
-  padding: 4rem 3rem 2rem;
-}
-.footer-inner {
-  max-width: 1200px; margin: 0 auto;
-  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 4rem;
-  padding-bottom: 3rem;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  margin-bottom: 2rem;
-}
-.footer-brand h3 {
-  font-family: var(--font-display);
-  font-size: 1.6rem; font-weight: 400; color: var(--sand-light);
-  margin-bottom: 0.75rem;
-}
-.footer-brand p {
-  font-size: 0.85rem; color: rgba(255,255,255,0.45);
-  line-height: 1.7; max-width: 280px;
-}
-.footer-heading {
-  font-family: var(--font-ui); font-size: 0.6rem;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--terracotta); margin-bottom: 1.25rem;
-}
-.footer-links { list-style: none; }
-.footer-links li { margin-bottom: 0.6rem; }
-.footer-links a {
-  font-size: 0.85rem; color: rgba(255,255,255,0.45);
-  text-decoration: none; transition: color 0.3s;
-}
-.footer-links a:hover { color: var(--sand); }
-.footer-bottom {
-  max-width: 1200px; margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.footer-bottom p {
-  font-size: 0.75rem; color: rgba(255,255,255,0.25);
-}
-.footer-roses {
-  font-family: var(--font-display);
-  font-size: 0.9rem; font-style: italic;
-  color: rgba(255,255,255,0.2);
-}
-.whatsapp-float {
-  position: fixed; bottom: 2rem; right: 2rem; z-index: 500;
-  width: 56px; height: 56px; border-radius: 50%;
-  background: #25D366; color: white;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.6rem; text-decoration: none;
-  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-  transition: all 0.3s var(--ease-luxury);
-  animation: floatBounce 3s ease-in-out infinite;
-}
-.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 8px 28px rgba(37,211,102,0.5); }
-
-/* ─── MOBILE MENU ─── */
-#mobile-menu {
-  display: none; position: fixed; inset: 0; z-index: 999;
-  background: var(--night);
-  flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
-}
-#mobile-menu.open { display: flex; }
-#mobile-menu a {
-  font-family: var(--font-display);
-  font-size: 2rem; font-weight: 300; font-style: italic;
-  color: var(--sand-light); text-decoration: none;
-  transition: color 0.3s;
-}
-#mobile-menu a:hover { color: var(--terracotta); }
-.mobile-close {
-  position: absolute; top: 2rem; right: 2rem;
-  background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer;
-}
-
-/* ─── KEYFRAMES ─── */
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes pulse {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
-}
-@keyframes scrollLine {
-  0% { transform: scaleY(0); transform-origin: top; }
-  50% { transform: scaleY(1); transform-origin: top; }
-  51% { transform: scaleY(1); transform-origin: bottom; }
-  100% { transform: scaleY(0); transform-origin: bottom; }
-}
-@keyframes scrollLeft {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-@keyframes lightboxIn {
-  from { opacity: 0; transform: scale(0.92); }
-  to { opacity: 1; transform: scale(1); }
-}
-@keyframes floatBounce {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-}
-
-/* ─── RESPONSIVE ─── */
-@media (max-width: 1024px) {
-  .about-container, .contact-container { grid-template-columns: 1fr; gap: 3rem; }
-  .about-images { height: 400px; }
-  .rooms-grid { grid-template-columns: 1fr 1fr; }
-  .gallery-masonry { columns: 2; }
-  .why-grid { grid-template-columns: 1fr 1fr; }
-  .footer-inner { grid-template-columns: 1fr 1fr; }
-  .exp-header { grid-template-columns: 1fr; gap: 1.5rem; }
-}
-@media (max-width: 768px) {
-  #navbar { padding: 1.2rem 1.5rem; }
-  #navbar.scrolled { padding: 0.9rem 1.5rem; }
-  .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
-  .rooms-grid { grid-template-columns: 1fr; }
-  .gallery-masonry { columns: 1; }
-  .why-grid { grid-template-columns: 1fr; }
-  .exp-grid { grid-template-columns: 1fr; }
-  .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
-  section { padding: 5rem 0 !important; }
-  .about-container, .exp-container, .rooms-container, .gallery-container, .why-container, .test-container, .booking-container, .contact-container { padding: 0 1.5rem; }
-  .test-card { min-width: 280px; max-width: 280px; }
-  .lightbox-nav { display: none; }
-  .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
-  footer { padding: 3rem 1.5rem 2rem; }
-}
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Kasbah Abdou",
+  "alternateName": "Kasbah Abdou – Abdou Trek",
+  "description": "Maison d’hôtes familiale en pisé dans la Vallée des Roses, près de Kelaat M’Gouna. Hébergement, cuisine marocaine et organisation de randonnées et d’excursions avec Abdou Trek.",
+  "url": "https://abdoutrek.vercel.app/",
+  "image": "https://abdoutrek.vercel.app/images/og-kasbah-abdou.jpg",
+  "telephone": "+212624419637",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tizi Aït Ridi",
+    "addressLocality": "Kelaat M’Gouna",
+    "addressRegion": "Province de Tinghir",
+    "addressCountry": "MA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 31.1944316, "longitude": -6.1839094 },
+  "hasMap": "https://maps.app.goo.gl/1fSrmQLe1N9DgbMM9",
+  "sameAs": ["https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html"]
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-<!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/212600000000" class="whatsapp-float" title="WhatsApp" aria-label="Contactez-nous sur WhatsApp">
-  💬
-</a>
+<!-- Pictogrammes réutilisables -->
+<svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.5l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5L1.5 12 9 9z M12 5.6L9.9 9.9 5.6 12l4.3 2.1L12 18.4l2.1-4.3 4.3-2.1-4.3-2.1z" fill="currentColor" fill-rule="evenodd"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8.5" y="8.5" width="23" height="23"/><rect x="8.5" y="8.5" width="23" height="23" transform="rotate(45 20 20)"/><path d="M16 31.5V24a4 4 0 0 1 8 0v7.5"/></g></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01zm-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.24 8.24 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.01 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.5 1.5V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V9l3-2V4h3v1.5L12 4l8 5v12z"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></g></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2.5 20 9 9l3.5 5.5L15 11l6.5 9z"/><path d="M7.2 12.1 9 13.5l1.6-1.4"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
 
-<!-- MOBILE MENU -->
-<div id="mobile-menu" role="dialog" aria-label="Menu navigation">
-  <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Fermer le menu">✕</button>
-  <a href="#about" onclick="closeMobileMenu()">Notre Histoire</a>
-  <a href="#rooms" onclick="closeMobileMenu()">Chambres</a>
-  <a href="#gallery" onclick="closeMobileMenu()">Galerie</a>
-  <a href="#experiences" onclick="closeMobileMenu()">Expériences</a>
-  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
-  <a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" style="color:var(--terracotta) !important;font-style:normal;font-family:var(--font-ui);font-size:1rem;letter-spacing:0.15em;text-transform:uppercase;border:1px solid var(--terracotta);padding:0.75rem 2rem;border-radius:2px;">Réserver</a>
-</div>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 
-<!-- NAVBAR -->
-<nav id="navbar" role="navigation" aria-label="Navigation principale">
-  <a href="#" class="nav-logo">Kasbah Abdou</a>
-  <ul class="nav-links">
-    <li><a href="#about">Notre Histoire</a></li>
-    <li><a href="#rooms">Chambres</a></li>
-    <li><a href="#gallery">Galerie</a></li>
-    <li><a href="#experiences">Expériences</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" class="nav-cta">Réserver</a></li>
-  </ul>
-  <button class="nav-hamburger" onclick="openMobileMenu()" aria-label="Ouvrir le menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg" id="heroBg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-pattern"></div>
-  <div class="hero-content">
-    <div class="hero-eyebrow">Kelaat M'Gouna · Vallée des Roses · Maroc</div>
-    <h1 class="hero-title">Kasbah <em>Abdou</em></h1>
-    <p class="hero-subtitle">Une expérience authentique au cœur du pays des roses</p>
-    <div class="hero-cta-group">
-      <a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" class="btn-primary">Réserver maintenant</a>
-      <a href="#about" class="btn-secondary">Découvrir</a>
-    </div>
-  </div>
-  <div class="hero-scroll" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
-    <div class="scroll-line"></div>
-    <span>Défiler</span>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="about-container">
-    <div class="about-images reveal-left">
-      <img class="about-img-main" 
-        src="photos/21036.png"
-        alt="Façade authentique de la Kasbah Abdou avec ses portes bleues cobalt"
-        loading="lazy">
-      <img class="about-img-secondary"
-        src="photos/21102.jpg"
-        alt="Thé à la menthe servi dans la tradition berbère"
-        loading="lazy">
-      <div class="about-badge">
-        +25<span>ans d'accueil</span>
-      </div>
-    </div>
-    <div class="about-text reveal-right">
-      <div class="section-label">Notre Histoire</div>
-      <h2 class="section-title-main">Une kasbah familiale, <em>une âme berbère</em></h2>
-      <p class="lead">Au cœur de la Vallée des Roses, là où les montagnes de l'Atlas rencontrent les champs de roses de Kelaat M'Gouna, la Kasbah Abdou vous ouvre ses portes.</p>
-      <p>Notre famille vous accueille depuis des générations dans cette demeure de pisé aux portes bleues cobalt — couleur de ciel et de tradition berbère. Chaque pierre raconte l'histoire de notre terre, chaque repas partagé sous la pergola reflète notre hospitalité du cœur.</p>
-      <p>Ici, le temps s'écoule différemment. Les matins commencent avec le parfum du msemen tout juste préparé et le thé à la menthe versé à hauteur par notre hôte en djellaba. Les soirs se terminent sous un ciel étoilé, bercés par le silence des montagnes.</p>
-      <div class="about-quote">
-        <p>« Nous ne gérons pas un hôtel — nous partageons notre maison et notre joie de vivre avec nos hôtes. »</p>
-        <cite>— La famille Abdou</cite>
-      </div>
-      <div class="about-details">
-        <div class="about-detail">
-          <div class="number">8</div>
-          <div class="label">Chambres</div>
-        </div>
-        <div class="about-detail">
-          <div class="number">10</div>
-          <div class="label">Note Booking</div>
-        </div>
-        <div class="about-detail">
-          <div class="number">500+</div>
-          <div class="label">Voyageurs</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SEPARATOR -->
-<div class="separator" style="padding:2rem 3rem;background:var(--sand-pale)">
-  <div class="sep-line"></div>
-  <div class="sep-icon">
-    <div class="sep-diamond"></div>
-    <div class="sep-diamond" style="opacity:0.6;transform:rotate(45deg) scale(0.7)"></div>
-    <div class="sep-diamond"></div>
-  </div>
-  <div class="sep-line"></div>
-</div>
-
-<!-- ROOMS -->
-<section id="rooms">
-  <div class="rooms-container">
-    <div class="rooms-header reveal">
-      <div class="section-label" style="justify-content:center">Nos Hébergements</div>
-      <h2 class="section-title-main" style="text-align:center">Chambres <em>authentiques</em></h2>
-      <p style="font-size:0.95rem;line-height:1.8;color:#5A4030;text-align:center">Décorées à la main avec des tapis berbères, des boiseries sculptées et des lanternes en osier, nos chambres sont autant d'invitations à la sérénité.</p>
-    </div>
-    <div class="rooms-grid reveal">
-      <!-- Room 1 -->
-      <div class="room-card">
-        <div class="room-card-inner">
-          <img class="room-img"
-            src="/photos/20260516_172128.png"
-            alt="Chambre double avec plafond en bois sculpté" loading="lazy">
-          <div class="room-overlay">
-            <span class="room-tag">Chambre Double</span>
-            <h3 class="room-name">La Chambre des Roses</h3>
-            <p class="room-desc">Notre chambre la plus demandée, ornée d'un plafond en cèdre sculpté et d'une lanterne en osier tressé à la main. Lits jumeaux ou double, tapis berbère au sol.</p>
-            <div class="room-amenities">
-              <span class="room-amenity">Lit double ou jumeaux</span>
-              <span class="room-amenity">Salle de bain privée</span>
-              <span class="room-amenity">Vue jardin</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- Room 2 -->
-      <div class="room-card">
-        <div class="room-card-inner">
-          <img class="room-img"
-            src="/photos/21036.png"
-            alt="Chambre familiale berbère" loading="lazy">
-          <div class="room-overlay">
-            <span class="room-tag">Chambre Familiale</span>
-            <h3 class="room-name">La Suite Berbère</h3>
-            <p class="room-desc">Spacieuse et lumineuse, idéale pour les familles. Murs ocre chauds, salon attenant avec banquettes traditionnelles garnies de coussins brodés.</p>
-            <div class="room-amenities">
-              <span class="room-amenity">3 à 4 personnes</span>
-              <span class="room-amenity">Salon attenant</span>
-              <span class="room-amenity">Climatiseur</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- Room 3 -->
-      <div class="room-card">
-        <div class="room-card-inner">
-          <img class="room-img"
-            src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/877896549.jpg?k=7af84d53fec5b82a13ad7687d2360e64580b6689f3a7f73978872cdc860f8364&o="
-            alt="Chambre simple avec vue" loading="lazy">
-          <div class="room-overlay">
-            <span class="room-tag">Chambre Simple</span>
-            <h3 class="room-name">La Chambre du Voyageur</h3>
-            <p class="room-desc">Cosy et authentique, parfaite pour le voyageur solitaire en quête de dépaysement total. Décor berbère épuré, fenêtre bleue donnant sur la vallée.</p>
-            <div class="room-amenities">
-              <span class="room-amenity">1 personne</span>
-              <span class="room-amenity">Petit-déjeuner inclus</span>
-              <span class="room-amenity">Rangements</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div style="text-align:center;margin-top:2.5rem" class="reveal">
-      <a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" class="btn-primary" style="display:inline-block">Voir les disponibilités</a>
-    </div>
-  </div>
-</section>
-
-<!-- GALLERY -->
-<section id="gallery">
-  <div class="gallery-container">
-    <div class="gallery-header reveal">
-      <div class="section-label">Galerie Photos</div>
-      <h2 class="section-title-main">Vivez la <em>Kasbah</em></h2>
-    </div>
-    <div class="gallery-masonry reveal">
-      <div class="gallery-item" onclick="openLightbox(0)">
-        <img src="photos/file_00000000536c720aa78750f6b09c7fe2.png" alt="Façade de la kasbah" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(1)">
-        <img src="photos/20746.png" alt="Cérémonie du thé" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(2)">
-        <img src="photos/20878.png" alt="Architecture berbère" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(3)">
-        <img src="photos/21102.jpg" alt="Salon traditionnel" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(4)">
-        <img src="photos/20260516_172509.jpg.jpeg" alt="Chambre avec décor berbère" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(5)">
-        <img src="photos/20756.png" alt="Petit-déjeuner traditionnel" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(6)">
-        <img src="photos/20260516_172549.jpg.jpeg" alt="Vallée des Roses" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(7)">
-        <img src="photos/20260516_172214.jpg.jpeg" alt="Pergola et jardin" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-      <div class="gallery-item" onclick="openLightbox(8)">
-        <img src="photos/20260516_172128.png" alt="Vue sur les montagnes" loading="lazy">
-        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- LIGHTBOX -->
-<div id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse d'images">
-  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Fermer">✕</button>
-  <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)" aria-label="Image précédente">‹</button>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="">
-  <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)" aria-label="Image suivante">›</button>
-  <div class="lightbox-caption" id="lightboxCaption">Kasbah Abdou — Kelaat M'Gouna</div>
-</div>
-
-<!-- EXPERIENCES -->
-<section id="experiences">
-  <div class="exp-container">
-    <div class="exp-header">
-      <div>
-        <div class="section-label">À Vivre</div>
-        <h2 class="section-title-main">Expériences <em>inoubliables</em></h2>
-      </div>
-      <div class="exp-header-right reveal-right">
-        <p>Au-delà d'un simple séjour, la Kasbah Abdou vous ouvre les portes d'une immersion totale dans la culture berbère, les paysages grandioses de l'Atlas et les saveurs authentiques du Maroc profond.</p>
-      </div>
-    </div>
-    <div class="exp-grid reveal">
-      <div class="exp-card">
-        <img class="exp-img" src="photos/2167892.png" alt="Vallée des Roses en fleur" loading="lazy">
-        <div class="exp-tint" style="background:linear-gradient(180deg,rgba(184,92,120,0.3),rgba(107,63,31,0.85))"></div>
-        <div class="exp-content">
-          <div class="exp-icon">🌹</div>
-          <h3 class="exp-name">Vallée des Roses</h3>
-          <p class="exp-text">En mai, les champs de roses damaskènes parfument tout le pays. Promenez-vous au cœur des plantations, assistez à la récolte à l'aube et découvrez la distillation de l'eau de rose.</p>
-        </div>
-      </div>
-      <div class="exp-card">
-        <img class="exp-img" src="photos/234564.png" alt="Randonnée dans l'Atlas" loading="lazy">
-        <div class="exp-tint" style="background:linear-gradient(180deg,rgba(46,111,191,0.2),rgba(28,28,26,0.85))"></div>
-        <div class="exp-content">
-          <div class="exp-icon">🏔️</div>
-          <h3 class="exp-name">Randonnées Atlas</h3>
-          <p class="exp-text">Des sentiers muletiers millénaires vous mènent vers des gorges spectaculaires et des villages berbères suspendus entre ciel et roche. Guides locaux disponibles.</p>
-        </div>
-      </div>
-      <div class="exp-card">
-        <img class="exp-img" src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700&q=80" alt="Cuisine marocaine traditionnelle" loading="lazy">
-        <div class="exp-tint" style="background:linear-gradient(180deg,rgba(193,68,14,0.2),rgba(62,34,16,0.85))"></div>
-        <div class="exp-content">
-          <div class="exp-icon">🫕</div>
-          <h3 class="exp-name">Cuisine Berbère</h3>
-          <p class="exp-text">Msemen croustillant au miel d'argan, tajine d'agneau aux pruneaux, harira fumante... Chaque repas est une initiation aux saveurs d'une gastronomie millénaire.</p>
-        </div>
-      </div>
-      <div class="exp-card">
-        <img class="exp-img" src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=700&q=80" alt="Culture locale berbère" loading="lazy">
-        <div class="exp-tint" style="background:linear-gradient(180deg,rgba(107,63,31,0.3),rgba(28,28,26,0.85))"></div>
-        <div class="exp-content">
-          <div class="exp-icon">🎭</div>
-          <h3 class="exp-name">Culture & Artisanat</h3>
-          <p class="exp-text">Poteries de Tamegroute aux reflets verts, tapis berbères tissés à la main, bijoux en argent du souk de Kelaat M'Gouna. Un patrimoine vivant à découvrir.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY US -->
-<section id="why">
-  <div class="why-container">
-    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto">
-      <div class="section-label" style="justify-content:center">Nos Engagements</div>
-      <h2 class="section-title-main">Pourquoi choisir <em>Kasbah Abdou</em> ?</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-item reveal reveal-delay-1">
-        <span class="why-icon">🏰</span>
-        <h3 class="why-title">Architecture Authentique</h3>
-        <p class="why-desc">Pisé traditionnel, sculptures berbères, portes en bois de cèdre. Notre kasbah est un témoignage vivant de l'architecture ancestrale du Haut-Atlas.</p>
-      </div>
-      <div class="why-item reveal reveal-delay-2">
-        <span class="why-icon">🌄</span>
-        <h3 class="why-title">Vue Panoramique</h3>
-        <p class="why-desc">Depuis notre terrasse, la vallée se déploie dans toute sa splendeur : champs de roses à perte de vue, sommets enneigés de l'Atlas et villages de pisé.</p>
-      </div>
-      <div class="why-item reveal reveal-delay-3">
-        <span class="why-icon">🍽️</span>
-        <h3 class="why-title">Cuisine du Terroir</h3>
-        <p class="why-desc">Produits locaux et de saison, recettes familiales transmises de génération en génération. Petit-déjeuner berbère complet inclus dans chaque séjour.</p>
-      </div>
-      <div class="why-item reveal reveal-delay-1">
-        <span class="why-icon">🤝</span>
-        <h3 class="why-title">Hospitalité du Cœur</h3>
-        <p class="why-desc">Ici, vous n'êtes pas un client mais un invité de la famille. Notre chaleur humaine et notre disponibilité font de chaque séjour une expérience unique.</p>
-      </div>
-      <div class="why-item reveal reveal-delay-2">
-        <span class="why-icon">☮️</span>
-        <h3 class="why-title">Sérénité Absolue</h3>
-        <p class="why-desc">Loin de l'agitation des circuits touristiques, la Kasbah Abdou est un havre de paix où le temps s'arrête et où la nature reprend ses droits.</p>
-      </div>
-      <div class="why-item reveal reveal-delay-3">
-        <span class="why-icon">🗺️</span>
-        <h3 class="why-title">Position Idéale</h3>
-        <p class="why-desc">Porte d'entrée de la Vallée des Roses, à proximité des gorges du Dadès, des dunes de Merzouga et des kasbahs de la Route des Kasbahs.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section id="testimonials">
-  <div class="test-container">
-    <div class="test-header reveal">
-      <div class="section-label">Ils Nous Font Confiance</div>
-      <h2 class="section-title-main">Ce que disent nos <em>voyageurs</em></h2>
-    </div>
-  </div>
-  <div class="test-track-wrapper">
-    <div class="test-track" id="testTrack">
-      <!-- DUPLICATED FOR INFINITE SCROLL -->
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Une expérience qui nous a profondément touchés. L'accueil chaleureux de la famille Abdou, les repas délicieux servis sous la pergola... Nous sommes repartis le cœur plein. »</p>
-        <div class="test-author">
-          <div class="test-avatar">MF</div>
-          <div class="test-info">
-            <div class="test-name">Marie-France L.</div>
-            <div class="test-origin">Lyon, France</div>
-          </div>
-          <div class="test-platform">Booking.com</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« La kasbah est exactement comme sur les photos — magnifique. Le petit-déjeuner berbère avec le msemen maison était incroyable. Nous y retournerons certainement. »</p>
-        <div class="test-author">
-          <div class="test-avatar">JP</div>
-          <div class="test-info">
-            <div class="test-name">Jean-Pierre D.</div>
-            <div class="test-origin">Bruxelles, Belgique</div>
-          </div>
-          <div class="test-platform">TripAdvisor</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Trois nuits dans cet endroit magique nous ont ressourcés comme jamais. La vue sur la vallée, le silence des étoiles, la gentillesse d'Abdou... Un vrai paradis berbère. »</p>
-        <div class="test-author">
-          <div class="test-avatar">SC</div>
-          <div class="test-info">
-            <div class="test-name">Sophie & Christophe</div>
-            <div class="test-origin">Genève, Suisse</div>
-          </div>
-          <div class="test-platform">Booking.com</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Nous avions choisi la Kasbah Abdou pour notre voyage de noces. L'équipe a tout fait pour rendre ce séjour inoubliable. Romanesque, authentique, parfait. »</p>
-        <div class="test-author">
-          <div class="test-avatar">AM</div>
-          <div class="test-info">
-            <div class="test-name">Antoine & Marion</div>
-            <div class="test-origin">Montréal, Canada</div>
-          </div>
-          <div class="test-platform">Google</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Les chambres sont décorées avec goût, les repas sont un enchantement et la famille vous accueille comme si vous étiez chez vous. Je recommande à 1000%. »</p>
-        <div class="test-author">
-          <div class="test-avatar">HL</div>
-          <div class="test-info">
-            <div class="test-name">Hélène L.</div>
-            <div class="test-origin">Toulouse, France</div>
-          </div>
-          <div class="test-platform">Booking.com</div>
-        </div>
-      </div>
-      <!-- DUPLICATE for seamless loop -->
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Une expérience qui nous a profondément touchés. L'accueil chaleureux de la famille Abdou, les repas délicieux servis sous la pergola... Nous sommes repartis le cœur plein. »</p>
-        <div class="test-author">
-          <div class="test-avatar">MF</div>
-          <div class="test-info">
-            <div class="test-name">Marie-France L.</div>
-            <div class="test-origin">Lyon, France</div>
-          </div>
-          <div class="test-platform">Booking.com</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« La kasbah est exactement comme sur les photos — magnifique. Le petit-déjeuner berbère avec le msemen maison était incroyable. Nous y retournerons certainement. »</p>
-        <div class="test-author">
-          <div class="test-avatar">JP</div>
-          <div class="test-info">
-            <div class="test-name">Jean-Pierre D.</div>
-            <div class="test-origin">Bruxelles, Belgique</div>
-          </div>
-          <div class="test-platform">TripAdvisor</div>
-        </div>
-      </div>
-      <div class="test-card">
-        <div class="test-stars">★★★★★</div>
-        <p class="test-text">« Trois nuits dans cet endroit magique nous ont ressourcés comme jamais. La vue sur la vallée, le silence des étoiles, la gentillesse d'Abdou... Un vrai paradis berbère. »</p>
-        <div class="test-author">
-          <div class="test-avatar">SC</div>
-          <div class="test-info">
-            <div class="test-name">Sophie & Christophe</div>
-            <div class="test-origin">Genève, Suisse</div>
-          </div>
-          <div class="test-platform">Booking.com</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BOOKING CTA -->
-<section id="booking">
-  <div class="booking-pattern"></div>
-  <div class="booking-container">
-    <p class="booking-eyebrow">Disponibilités en temps réel</p>
-    <h2 class="booking-title">Réservez votre <em>séjour</em> dès maintenant</h2>
-    <p class="booking-desc">Chaque nuit passée à la Kasbah Abdou est unique. Nos chambres sont disponibles à la réservation directe sur Booking.com — meilleur tarif garanti et confirmation immédiate.</p>
-    <a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" class="booking-cta">Réserver sur Booking.com</a>
-    <p class="booking-note">
-      <span>🔒</span>
-      <span>Paiement sécurisé · Annulation flexible · Confirmation immédiate</span>
-    </p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-container">
-    <div class="contact-info">
-      <div class="section-label reveal">Nous Trouver</div>
-      <h2 class="section-title-main reveal">Venez nous <em>rendre visite</em></h2>
-      <p class="contact-desc reveal">Nous sommes situés à Kelaat M'Gouna, au cœur de la Vallée des Roses, à 110 km de Ouarzazate et 200 km de Marrakech. Notre équipe est disponible pour vous aider à planifier votre voyage.</p>
-
-      <div class="contact-item reveal">
-        <div class="contact-icon">📍</div>
-        <div>
-          <div class="contact-label">Adresse</div>
-          <p class="contact-value">Tizi,Kelaat M'Gouna, Province de Tinghir<br>Vallée des Roses, Maroc</p>
-        </div>
-      </div>
-      <div class="contact-item reveal">
-        <div class="contact-icon">📞</div>
-        <div>
-          <div class="contact-label">Téléphone</div>
-          <a href="tel:+212668960545" class="contact-value">+212 668960545</a>
-        </div>
-      </div>
-      <div class="contact-item reveal">
-        <div class="contact-icon">💬</div>
-        <div>
-          <div class="contact-label">WhatsApp</div>
-          <a href="https://wa.me/212668960545" class="contact-value" target="_blank">+212 668 960 545</a>
-        </div>
-      </div>
-      <div class="contact-item reveal">
-        <div class="contact-icon">✉️</div>
-        <div>
-          <div class="contact-label">Email</div>
-          <a href="mailto:contact@kasbah-abdou.ma" class="contact-value">abdoutrek@gmail.com</a>
-        </div>
-      </div>
-      <div class="contact-item reveal">
-        <div class="contact-icon">🕐</div>
-        <div>
-          <div class="contact-label">Réception</div>
-          <p class="contact-value">Ouverte 7j/7 · 8h00 – 22h00</p>
-        </div>
-      </div>
-    </div>
-   <div class="contact-map reveal-right">
-  <iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3415.828620836109!2d-6.1864843!3d31.1944316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdbcbd7794e8c12d%3A0xf8d92671ff51dafe!2sKasbah%20abdou!5e0!3m2!1sfr!2sma!4v1717430000000!5m2!1sfr!2sma"
-    allowfullscreen=""
-    loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade"
-    title="Localisation de la Kasbah Abdou"
-    aria-label="Carte Google Maps — Kasbah Abdou">
-  </iframe>
-</div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <h3>Kasbah Abdou</h3>
-      <p>Une maison d'hôtes familiale au cœur de la Vallée des Roses, entre ciel bleu de l'Atlas et terre ocre du désert. Kelaat M'Gouna, Maroc.</p>
-    </div>
-    <div>
-      <p class="footer-heading">Navigation</p>
-      <ul class="footer-links">
-        <li><a href="#about">Notre Histoire</a></li>
-        <li><a href="#rooms">Chambres</a></li>
-        <li><a href="#gallery">Galerie</a></li>
-        <li><a href="#experiences">Expériences</a></li>
-        <li><a href="#why">Pourquoi Nous</a></li>
+<!-- ============================ EN-TÊTE ============================ -->
+<header class="site-header" id="header">
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Kasbah Abdou – retour à l’accueil">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand-text">
+        <span class="brand-name">Kasbah Abdou</span>
+        <span class="brand-sub">&amp; Abdou Trek</span>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#kasbah">La Kasbah</a></li>
+        <li><a href="#chambres">Nos chambres</a></li>
+        <li><a href="#excursions">Nos excursions</a></li>
+        <li><a href="#galerie">Galerie</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <a class="btn btn--cobalt" href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" rel="noopener">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ============================ HÉROS ============================ -->
+<section class="hero" id="accueil" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <img src="images/kasbah/facade-kasbah-abdou-1440.webp"
+         srcset="images/kasbah/facade-kasbah-abdou-480.webp 480w, images/kasbah/facade-kasbah-abdou-960.webp 960w, images/kasbah/facade-kasbah-abdou-1440.webp 1440w"
+         sizes="100vw" width="1440" height="954" fetchpriority="high"
+         alt="Façade en pisé de la Kasbah Abdou, avec ses créneaux, sa porte bleue et son enseigne, sous un ciel bleu">
+  </div>
+  <div class="wrap hero-content">
+    <p class="hero-place"><svg aria-hidden="true"><use href="#i-pin"/></svg> Tizi Aït Ridi · Kelaat M’Gouna · Vallée des Roses, Maroc</p>
+    <h1 id="hero-title">Bienvenue à <em>Kasbah Abdou</em></h1>
+    <p class="hero-tagline">Une maison authentique au cœur de la Vallée des Roses</p>
+    <p class="hero-text">Découvrez l’hospitalité marocaine, les paysages de l’Atlas et les trésors du sud du Maroc.</p>
+    <div class="hero-actions">
+      <a class="btn btn--terracotta" href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-calendar"/></svg> Réserver mon séjour
+      </a>
+      <a class="btn btn--ghost-light" href="#excursions">Découvrir nos excursions</a>
     </div>
-    <div>
-      <p class="footer-heading">Réserver</p>
-      <ul class="footer-links">
-        <li><a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank">Booking.com</a></li>
-        <li><a href="https://wa.me/212600000000" target="_blank">WhatsApp</a></li>
-        <li><a href="tel:+212600000000">Téléphone Direct</a></li>
-        <li><a href="mailto:contact@kasbah-abdou.ma">Email</a></li>
+  </div>
+</section>
+
+<!-- Deux raisons de venir -->
+<div class="pillars">
+  <div class="wrap">
+    <a class="pillar" href="#chambres">
+      <span class="pillar-icon"><svg aria-hidden="true"><use href="#i-house"/></svg></span>
+      <div>
+        <h2>Kasbah Abdou</h2>
+        <p>Hébergement, hospitalité et cuisine marocaine dans une maison familiale en pisé.</p>
+      </div>
+    </a>
+    <a class="pillar" href="#excursions">
+      <span class="pillar-icon"><svg aria-hidden="true"><use href="#i-mountain"/></svg></span>
+      <div>
+        <h2>Abdou Trek</h2>
+        <p>Randonnées, excursions et découverte du sud marocain avec un guide de la vallée.</p>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- ============================ LA KASBAH ============================ -->
+<section class="section" id="kasbah" aria-labelledby="kasbah-title">
+  <div class="wrap story">
+    <div class="story-media reveal">
+      <div class="arch">
+        <img src="images/kasbah/facade-fenetre-bleue-960.webp"
+             srcset="images/kasbah/facade-fenetre-bleue-480.webp 480w, images/kasbah/facade-fenetre-bleue-960.webp 960w, images/kasbah/facade-fenetre-bleue-1440.webp 1440w"
+             sizes="(max-width: 960px) 90vw, 45vw" width="960" height="636" loading="lazy"
+             alt="Façade en pisé de la kasbah ornée de motifs en relief, avec porte et fenêtre en fer forgé bleu">
+      </div>
+      <figure class="inset">
+        <img src="images/region/abdou-oasis-960.webp"
+             srcset="images/region/abdou-oasis-480.webp 480w, images/region/abdou-oasis-960.webp 960w"
+             sizes="(max-width: 960px) 46vw, 24vw" width="960" height="600" loading="lazy"
+             alt="Abdou, de dos, coiffé d’un chèche noir, contemple l’oasis et les villages de la vallée">
+      </figure>
+    </div>
+
+    <div class="story-text reveal">
+      <p class="eyebrow">Notre histoire</p>
+      <h2 class="title" id="kasbah-title">Une kasbah familiale, <em>ouverte sur la vallée</em></h2>
+      <p class="lead">À Tizi Aït Ridi, petite oasis de montagne à quelques kilomètres de Kelaat M’Gouna, la Kasbah Abdou accueille les voyageurs dans une maison de pisé à l’architecture typique du sud marocain.</p>
+      <p>Ici, on prend le temps : un thé à la menthe sous la pergola, un repas préparé à la maison, une conversation qui se prolonge. La kasbah est aussi le point de départ d’Abdou Trek, fondé par Abdou, natif de la région et guide de montagne diplômé depuis 1995, passionné de botanique et d’ornithologie.</p>
+      <p>Notre ambition est simple : faire découvrir la vallée avec respect pour ses paysages et ses habitants, et faire travailler les gens d’ici – guides, cuisiniers, muletiers.</p>
+      <blockquote class="quote">
+        <p>« La marche sera pour vous une passerelle vers un autre peuple, une autre culture. »</p>
+        <cite>Abdou, fondateur d’Abdou Trek</cite>
+      </blockquote>
+      <ul class="facts">
+        <li class="fact"><strong>Tizi Aït Ridi</strong><span>près de Kelaat M’Gouna</span></li>
+        <li class="fact"><strong>Kasbah en pisé</strong><span>architecture du sud marocain</span></li>
+        <li class="fact"><strong>Abdou Trek</strong><span>randonnées guidées depuis la kasbah</span></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">
-    <p>© 2026 Kasbah Abdou · Tous droits réservés · Kelaat M'Gouna, Maroc</p>
-    <p class="footer-roses">🌹 Au cœur de la Vallée des Roses</p>
+</section>
+
+<!-- ============================ CHAMBRES ============================ -->
+<section class="section rooms" id="chambres" aria-labelledby="chambres-title">
+  <div class="wrap">
+    <div class="rooms-head reveal">
+      <div class="section-head">
+        <p class="eyebrow">Nos chambres et notre hospitalité</p>
+        <h2 class="title" id="chambres-title">Des chambres simples, <em>chaleureuses et lumineuses</em></h2>
+      </div>
+      <p>Murs aux tons de sable, tapis colorés, touches de bleu cobalt et lumière naturelle : nos chambres reflètent le caractère de la maison. Les équipements et les tarifs à jour de chaque chambre sont indiqués sur Booking.com.</p>
+    </div>
+
+    <div class="room-grid">
+      <article class="room reveal">
+        <div class="room-photo">
+          <img src="images/chambres/chambre-double-tapis-rouge-960.webp"
+               srcset="images/chambres/chambre-double-tapis-rouge-480.webp 480w, images/chambres/chambre-double-tapis-rouge-960.webp 960w, images/chambres/chambre-double-tapis-rouge-1440.webp 1440w"
+               sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 600px" width="960" height="636" loading="lazy"
+               alt="Chambre avec un lit double au couvre-lit rouge, tapis rouge et suspension en osier">
+        </div>
+        <div class="room-body">
+          <span class="room-tag">Lit double</span>
+          <h3>Tons chauds et osier tressé</h3>
+          <p>Un grand lit habillé de rouge, des tapis tissés et une suspension en osier pour une atmosphère douce et accueillante.</p>
+        </div>
+      </article>
+
+      <article class="room reveal">
+        <div class="room-photo">
+          <img src="images/chambres/chambre-deux-lits-960.webp"
+               srcset="images/chambres/chambre-deux-lits-480.webp 480w, images/chambres/chambre-deux-lits-960.webp 960w"
+               sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 440px" width="960" height="636" loading="lazy"
+               alt="Chambre lumineuse avec deux lits simples, rideaux clairs et tapis berbères sur un sol bleu et blanc">
+        </div>
+        <div class="room-body">
+          <span class="room-tag">Deux lits</span>
+          <h3>Baignée de lumière</h3>
+          <p>Deux lits côte à côte, des murs ocre et une grande fenêtre : idéale pour des amis ou des compagnons de randonnée.</p>
+        </div>
+      </article>
+
+      <article class="room reveal">
+        <div class="room-photo">
+          <img src="images/chambres/chambre-double-plafond-bois-960.webp"
+               srcset="images/chambres/chambre-double-plafond-bois-480.webp 480w, images/chambres/chambre-double-plafond-bois-960.webp 960w"
+               sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 440px" width="960" height="635" loading="lazy"
+               alt="Chambre avec un lit double au couvre-lit vert et jaune, plafond en poutres de bois et rideau vert">
+        </div>
+        <div class="room-body">
+          <span class="room-tag">Lit double</span>
+          <h3>Sous les poutres de bois</h3>
+          <p>Un plafond traditionnel en bois et roseaux, des couleurs vives et un espace de rangement ouvert.</p>
+        </div>
+      </article>
+
+      <article class="room reveal">
+        <div class="room-photo">
+          <img src="images/chambres/chambre-double-baldaquin-960.webp"
+               srcset="images/chambres/chambre-double-baldaquin-480.webp 480w, images/chambres/chambre-double-baldaquin-960.webp 960w, images/chambres/chambre-double-baldaquin-1440.webp 1440w"
+               sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 600px" width="960" height="636" loading="lazy"
+               alt="Chambre avec lit double en fer forgé bleu, ciel de lit turquoise, rideaux turquoise et tapis rouge">
+        </div>
+        <div class="room-body">
+          <span class="room-tag">Lit double</span>
+          <h3>Bleu cobalt et turquoise</h3>
+          <p>Un lit en fer forgé surmonté d’un ciel de lit, des rideaux turquoise et un grand tapis : le bleu de la kasbah jusque dans la chambre.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="washrooms reveal" role="group" aria-label="Salles d’eau">
+      <figure>
+        <img src="images/chambres/salle-eau-douche-480.webp" srcset="images/chambres/salle-eau-douche-480.webp 480w, images/chambres/salle-eau-douche-960.webp 960w" sizes="(max-width: 640px) 46vw, 380px" width="480" height="318" loading="lazy" alt="Salle d’eau carrelée avec douche et toilettes">
+      </figure>
+      <figure>
+        <img src="images/chambres/lavabo-miroir-bleu-480.webp" srcset="images/chambres/lavabo-miroir-bleu-480.webp 480w, images/chambres/lavabo-miroir-bleu-960.webp 960w" sizes="(max-width: 640px) 46vw, 380px" width="480" height="318" loading="lazy" alt="Lavabo maçonné bleu surmonté d’un miroir en fer forgé bleu">
+      </figure>
+      <figure>
+        <img src="images/chambres/lavabo-miroir-vert-480.webp" srcset="images/chambres/lavabo-miroir-vert-480.webp 480w, images/chambres/lavabo-miroir-vert-960.webp 960w" sizes="380px" width="480" height="319" loading="lazy" alt="Lavabo turquoise et miroir à cadre vert, frise jaune peinte au mur">
+      </figure>
+    </div>
+
+    <div class="rooms-cta reveal">
+      <p>Types de chambres, capacités, équipements et prix sont tenus à jour sur notre page Booking.com.</p>
+      <a class="btn btn--cobalt" href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" rel="noopener">Voir les disponibilités sur Booking.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- Table & hospitalité -->
+<section class="section" aria-labelledby="table-title">
+  <div class="wrap table">
+    <div class="table-mosaic reveal">
+      <figure>
+        <img src="images/cuisine/msemen-960.webp" srcset="images/cuisine/msemen-480.webp 480w, images/cuisine/msemen-960.webp 960w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 260px" width="960" height="636" loading="lazy"
+             alt="Msemen dorés servis sur une assiette verte, avec bols de céramique verte">
+      </figure>
+      <figure>
+        <img src="images/cuisine/baghrir-480.webp" srcset="images/cuisine/baghrir-480.webp 480w, images/cuisine/baghrir-960.webp 960w" sizes="(max-width: 640px) 46vw, 260px" width="480" height="318" loading="lazy"
+             alt="Assiette de baghrir, crêpes marocaines aux mille trous">
+      </figure>
+      <figure>
+        <img src="images/cuisine/petit-dejeuner-jardin-480.webp" srcset="images/cuisine/petit-dejeuner-jardin-480.webp 480w, images/cuisine/petit-dejeuner-jardin-960.webp 960w" sizes="(max-width: 640px) 46vw, 260px" width="480" height="319" loading="lazy"
+             alt="Table de petit-déjeuner dans le jardin : msemen, baghrir, thermos et verres à thé">
+      </figure>
+    </div>
+    <div class="table-text reveal">
+      <p class="eyebrow">La table de la kasbah</p>
+      <h2 class="title" id="table-title">Le goût de la <em>cuisine maison</em></h2>
+      <p class="lead">Msemen tout juste dorés, baghrir, thé à la menthe… La cuisine marocaine se partage ici simplement, à l’ombre de la pergola ou dans le salon.</p>
+      <ul class="ticks">
+        <li>Recettes marocaines préparées à la maison</li>
+        <li>Repas sous la pergola, au milieu du jardin</li>
+        <li>Le rituel du thé à la menthe pour accueillir nos hôtes</li>
+      </ul>
+      <a class="link-arrow" href="#galerie" data-filter-link="cuisine">Voir la cuisine en images <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ EXCURSIONS ============================ -->
+<section class="section excursions" id="excursions" aria-labelledby="excursions-title">
+  <figure class="panorama">
+    <img src="images/region/panorama-vallee-des-roses-1600.webp"
+         srcset="images/region/panorama-vallee-des-roses-960.webp 960w, images/region/panorama-vallee-des-roses-1600.webp 1600w, images/region/panorama-vallee-des-roses-2400.webp 2400w"
+         sizes="100vw" width="1600" height="377" loading="lazy"
+         alt="Panorama de la Vallée des Roses : une palmeraie verdoyante suit la courbe de l’oued entre plateaux arides et villages de terre">
+    <figcaption>Panorama sur la Vallée des Roses</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--rose">Abdou Trek · Nos excursions</p>
+      <h2 class="title" id="excursions-title">Explorer la vallée <em>avec un guide d’ici</em></h2>
+      <p class="lead">De la Vallée des Roses aux sommets de l’Atlas, nous préparons avec vous des sorties adaptées à vos envies, à votre temps et à votre rythme.</p>
+    </div>
+
+    <div class="bridge reveal">
+      <p><strong>Vous séjournez à la kasbah ?</strong>Parlez-nous de vos envies : nous vous conseillons sur place et organisons une excursion au départ de la maison.</p>
+      <a class="btn btn--whatsapp" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20j%E2%80%99aimerais%20organiser%20une%20excursion%20pendant%20mon%20s%C3%A9jour.%20Pouvez-vous%20me%20conseiller%20%3F" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Demander conseil
+      </a>
+    </div>
+
+    <div class="trip-grid">
+      <article class="trip reveal">
+        <div class="trip-visual">
+          <img src="images/region/vallee-des-roses-riviere-960.webp" srcset="images/region/vallee-des-roses-riviere-480.webp 480w, images/region/vallee-des-roses-riviere-960.webp 960w, images/region/vallee-des-roses-riviere-1440.webp 1440w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 580px" width="960" height="600" loading="lazy"
+               alt="La Vallée des Roses vue d’en haut : l’oued serpente entre jardins verdoyants, palmiers et villages de terre">
+        </div>
+        <div class="trip-body">
+          <span class="trip-kicker">Vallée des Roses</span>
+          <h3>Découverte de la Vallée des Roses</h3>
+          <p>Jardins irrigués, haies de rosiers, villages de pisé et kasbahs : une découverte à pied de la vallée qui entoure Kelaat M’Gouna, la « capitale des roses ».</p>
+          <a class="btn btn--outline" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l%E2%80%99excursion%20%C2%AB%20D%C3%A9couverte%20de%20la%20Vall%C3%A9e%20des%20Roses%20%C2%BB.%20Pouvez-vous%20me%20donner%20plus%20d%E2%80%99informations%20%3F" target="_blank" rel="noopener">Demander cette excursion</a>
+        </div>
+      </article>
+
+      <article class="trip reveal">
+        <div class="trip-visual">
+          <img src="images/region/ksar-pont-riviere-960.webp" srcset="images/region/ksar-pont-riviere-480.webp 480w, images/region/ksar-pont-riviere-960.webp 960w, images/region/ksar-pont-riviere-1440.webp 1440w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 580px" width="960" height="600" loading="lazy"
+               alt="Ancien ksar en terre aux tours crénelées, au bord d’une rivière bordée de rochers et de palmiers">
+        </div>
+        <div class="trip-body">
+          <span class="trip-kicker">Au départ de la kasbah</span>
+          <h3>Randonnées et villages berbères</h3>
+          <p>Des balades en étoile depuis la maison, à travers les villages, les anciens ksour et les jardins des environs, à la rencontre des habitants de la vallée.</p>
+          <a class="btn btn--outline" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l%E2%80%99excursion%20%C2%AB%20Randonn%C3%A9es%20et%20villages%20berb%C3%A8res%20%C2%BB.%20Pouvez-vous%20me%20donner%20plus%20d%E2%80%99informations%20%3F" target="_blank" rel="noopener">Demander cette excursion</a>
+        </div>
+      </article>
+
+      <article class="trip reveal">
+        <div class="trip-visual">
+          <img src="images/region/randonneurs-point-de-vue-960.webp" srcset="images/region/randonneurs-point-de-vue-480.webp 480w, images/region/randonneurs-point-de-vue-960.webp 960w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 380px" width="960" height="600" loading="lazy"
+               alt="Randonneurs en pause sur un promontoire rocheux, face à la vallée et aux montagnes">
+        </div>
+        <div class="trip-body">
+          <span class="trip-kicker">Haut-Atlas</span>
+          <h3>Trekking dans les montagnes</h3>
+          <p>Pour les marcheurs, des itinéraires vers les vallées et les massifs voisins, du M’Goun au Djebel Saghro, avec le soutien de muletiers.</p>
+          <a class="btn btn--outline" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20%C2%AB%20Trekking%20dans%20les%20montagnes%20%C2%BB.%20Pouvez-vous%20me%20donner%20plus%20d%E2%80%99informations%20%3F" target="_blank" rel="noopener">Demander cette excursion</a>
+        </div>
+      </article>
+
+      <article class="trip reveal">
+        <div class="trip-visual">
+          <img src="images/region/piste-roches-colorees-960.webp" srcset="images/region/piste-roches-colorees-480.webp 480w, images/region/piste-roches-colorees-960.webp 960w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 380px" width="960" height="600" loading="lazy"
+               alt="Piste au pied de falaises aux couches de roche ocre, verte et violette">
+        </div>
+        <div class="trip-body">
+          <span class="trip-kicker">Pistes du sud</span>
+          <h3>Excursions en 4x4</h3>
+          <p>Des pistes du Saghro aux paysages minéraux de l’Anti-Atlas, pour découvrir le sud marocain hors des grands axes.</p>
+          <a class="btn btn--outline" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20%C2%AB%20Excursions%20en%204x4%20%C2%BB.%20Pouvez-vous%20me%20donner%20plus%20d%E2%80%99informations%20%3F" target="_blank" rel="noopener">Demander cette excursion</a>
+        </div>
+      </article>
+
+      <article class="trip reveal">
+        <div class="trip-visual">
+          <img src="images/region/bivouac-mules-960.webp" srcset="images/region/bivouac-mules-480.webp 480w, images/region/bivouac-mules-960.webp 960w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 380px" width="960" height="600" loading="lazy"
+               alt="Bivouac au fond d’une vallée : tente blanche, mules et bagages près de murets en terre">
+        </div>
+        <div class="trip-body">
+          <span class="trip-kicker">Plusieurs jours</span>
+          <h3>Circuits de plusieurs jours</h3>
+          <p>Randonnées itinérantes avec portage par mulets, nuits chez l’habitant ou en bivouac : nous construisons l’itinéraire avec vous.</p>
+          <a class="btn btn--outline" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20%C2%AB%20Circuits%20de%20plusieurs%20jours%20%C2%BB.%20Pouvez-vous%20me%20donner%20plus%20d%E2%80%99informations%20%3F" target="_blank" rel="noopener">Demander cette excursion</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="adventure reveal">
+      <div>
+        <h3>Votre prochaine aventure commence ici.</h3>
+        <p>Envie d’explorer la Vallée des Roses, de parcourir les villages de montagne ou de découvrir les paysages du sud marocain ? Contactez-nous pour préparer une excursion adaptée à votre séjour.</p>
+      </div>
+      <div class="adventure-actions">
+        <a class="btn btn--light" href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20j%E2%80%99aimerais%20organiser%20une%20excursion%20pendant%20mon%20s%C3%A9jour.%20Pouvez-vous%20me%20conseiller%20%3F" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Organiser mon excursion
+        </a>
+        <small>Durée, niveau et tarif définis ensemble selon votre projet.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ GALERIE ============================ -->
+<section class="section" id="galerie" aria-labelledby="galerie-title">
+  <div class="wrap">
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">Galerie</p>
+      <h2 class="title" id="galerie-title">La kasbah et la vallée <em>en images</em></h2>
+    </div>
+
+    <div class="gallery-filters" role="group" aria-label="Filtrer la galerie">
+      <button class="filter" type="button" data-filter="tout" aria-pressed="true">Tout</button>
+      <button class="filter" type="button" data-filter="kasbah" aria-pressed="false">La Kasbah</button>
+      <button class="filter" type="button" data-filter="chambres" aria-pressed="false">Les chambres</button>
+      <button class="filter" type="button" data-filter="cuisine" aria-pressed="false">La cuisine et l’hospitalité</button>
+      <button class="filter" type="button" data-filter="vallee" aria-pressed="false">La Vallée des Roses</button>
+      <button class="filter" type="button" data-filter="randonnees" aria-pressed="false">Les randonnées et paysages</button>
+    </div>
+
+    <div class="gallery-grid" id="gallery">
+      <figure class="gallery-item is-wide is-tall" data-cat="kasbah"><button type="button" data-full="images/kasbah/facade-kasbah-abdou-1440.webp" aria-label="Agrandir : La façade de la kasbah"><img src="images/kasbah/facade-kasbah-abdou-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Façade en pisé de la Kasbah Abdou et sa porte bleue"></button><figcaption>La façade de la kasbah</figcaption></figure>
+      <figure class="gallery-item" data-cat="vallee"><button type="button" data-full="images/region/vallee-des-roses-riviere-1440.webp" aria-label="Agrandir : La Vallée des Roses"><img src="images/region/vallee-des-roses-riviere-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="L’oued serpente entre jardins et palmiers dans la Vallée des Roses"></button><figcaption>La Vallée des Roses</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-double-tapis-rouge-1440.webp" aria-label="Agrandir : Chambre double"><img src="images/chambres/chambre-double-tapis-rouge-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre avec lit double rouge et suspension en osier"></button><figcaption>Chambre double</figcaption></figure>
+      <figure class="gallery-item is-wide" data-cat="kasbah"><button type="button" data-full="images/kasbah/jardin-vue-atlas-1440.webp" aria-label="Agrandir : Le jardin, face à l’Atlas"><img src="images/kasbah/jardin-vue-atlas-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Jardin de la kasbah planté de jeunes arbres, avec vue sur le village et les montagnes de l’Atlas"></button><figcaption>Le jardin, face à l’Atlas</figcaption></figure>
+      <figure class="gallery-item" data-cat="cuisine"><button type="button" data-full="images/cuisine/the-a-la-menthe-1440.webp" aria-label="Agrandir : Le thé de bienvenue"><img src="images/cuisine/the-a-la-menthe-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Thé à la menthe servi aux voyageurs sous la pergola"></button><figcaption>Le thé de bienvenue</figcaption></figure>
+      <figure class="gallery-item is-tall" data-cat="randonnees"><button type="button" data-full="images/region/randonneurs-point-de-vue-1440.webp" aria-label="Agrandir : Pause face à la vallée"><img src="images/region/randonneurs-point-de-vue-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Randonneurs en pause sur un promontoire rocheux face à la vallée"></button><figcaption>Pause face à la vallée</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/terrasse-ombragee-1440.webp" aria-label="Agrandir : La terrasse ombragée"><img src="images/kasbah/terrasse-ombragee-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Allée ombragée par une pergola aux piliers bleus le long des chambres"></button><figcaption>La terrasse ombragée</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-double-baldaquin-1440.webp" aria-label="Agrandir : Bleu cobalt et turquoise"><img src="images/chambres/chambre-double-baldaquin-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre avec lit double en fer forgé bleu et ciel de lit turquoise"></button><figcaption>Bleu cobalt et turquoise</figcaption></figure>
+      <figure class="gallery-item is-wide" data-cat="randonnees"><button type="button" data-full="images/region/ksar-pont-riviere-1440.webp" aria-label="Agrandir : Ancien ksar au bord de l’oued"><img src="images/region/ksar-pont-riviere-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Ancien ksar en terre aux tours crénelées au bord d’une rivière"></button><figcaption>Ancien ksar au bord de l’oued</figcaption></figure>
+      <figure class="gallery-item" data-cat="cuisine"><button type="button" data-full="images/cuisine/msemen-1440.webp" aria-label="Agrandir : Msemen maison"><img src="images/cuisine/msemen-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Msemen dorés et bols de céramique verte"></button><figcaption>Msemen maison</figcaption></figure>
+      <figure class="gallery-item" data-cat="vallee"><button type="button" data-full="images/region/vallee-des-roses-village-1440.webp" aria-label="Agrandir : Village de la vallée"><img src="images/region/vallee-des-roses-village-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Village de terre et sa mosquée au milieu des jardins de la Vallée des Roses"></button><figcaption>Village de la vallée</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/coin-detente-pergola-1440.webp" aria-label="Agrandir : Coin détente sous la pergola"><img src="images/kasbah/coin-detente-pergola-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Banquette garnie de coussins sous la pergola aux piliers bleus"></button><figcaption>Coin détente sous la pergola</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-deux-lits-1440.webp" aria-label="Agrandir : Chambre à deux lits"><img src="images/chambres/chambre-deux-lits-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre lumineuse avec deux lits simples"></button><figcaption>Chambre à deux lits</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/bivouac-mules-1440.webp" aria-label="Agrandir : Bivouac en randonnée"><img src="images/region/bivouac-mules-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Tente blanche, mules et bagages au bivouac"></button><figcaption>Bivouac en randonnée</figcaption></figure>
+      <figure class="gallery-item is-tall" data-cat="kasbah"><button type="button" data-full="images/kasbah/salon-plafond-peint-1440.webp" aria-label="Agrandir : Le salon au plafond peint"><img src="images/kasbah/salon-plafond-peint-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Salon avec plafond en bois peint, arc bleu sculpté et banquettes basses"></button><figcaption>Le salon au plafond peint</figcaption></figure>
+      <figure class="gallery-item is-wide" data-cat="vallee"><button type="button" data-full="images/region/fond-de-vallee-palmeraie-1440.webp" aria-label="Agrandir : Palmeraie en fond de vallée"><img src="images/region/fond-de-vallee-palmeraie-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Palmeraie verdoyante au pied de falaises rouges striées"></button><figcaption>Palmeraie en fond de vallée</figcaption></figure>
+      <figure class="gallery-item" data-cat="cuisine"><button type="button" data-full="images/cuisine/baghrir-1440.webp" aria-label="Agrandir : Baghrir"><img src="images/cuisine/baghrir-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Assiette de baghrir, crêpes aux mille trous"></button><figcaption>Baghrir</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-deux-lits-turquoise-1440.webp" aria-label="Agrandir : Deux lits et rideaux turquoise"><img src="images/chambres/chambre-deux-lits-turquoise-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre avec deux lits simples et rideaux turquoise"></button><figcaption>Deux lits et rideaux turquoise</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/piste-roches-colorees-1440.webp" aria-label="Agrandir : Pistes du sud"><img src="images/region/piste-roches-colorees-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Piste au pied de falaises aux roches multicolores"></button><figcaption>Pistes du sud</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/facade-porte-bleue-1440.webp" aria-label="Agrandir : Portes et fenêtres bleues"><img src="images/kasbah/facade-porte-bleue-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Mur en pisé à motifs, porte et fenêtre en fer forgé bleu"></button><figcaption>Portes et fenêtres bleues</figcaption></figure>
+      <figure class="gallery-item is-wide" data-cat="vallee"><button type="button" data-full="images/region/vallee-des-roses-oued-1440.webp" aria-label="Agrandir : L’oued de la Vallée des Roses"><img src="images/region/vallee-des-roses-oued-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Méandres de l’oued et cultures dans la Vallée des Roses"></button><figcaption>L’oued de la Vallée des Roses</figcaption></figure>
+      <figure class="gallery-item" data-cat="cuisine"><button type="button" data-full="images/kasbah/table-jardin-1440.webp" aria-label="Agrandir : Table dressée dans le jardin"><img src="images/kasbah/table-jardin-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Table dressée d’une nappe blanche sous la pergola du jardin"></button><figcaption>Table dressée dans le jardin</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-double-plafond-bois-1440.webp" aria-label="Agrandir : Sous les poutres de bois"><img src="images/chambres/chambre-double-plafond-bois-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre double sous un plafond en poutres de bois"></button><figcaption>Sous les poutres de bois</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/tizi-ait-ridi-montagnes-1440.webp" aria-label="Agrandir : Tizi Aït Ridi et l’Atlas"><img src="images/region/tizi-ait-ridi-montagnes-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Le village de Tizi Aït Ridi au pied d’une colline rocheuse, montagnes en arrière-plan"></button><figcaption>Tizi Aït Ridi et l’Atlas</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/jardin-pergola-1440.webp" aria-label="Agrandir : Le jardin et ses pergolas"><img src="images/kasbah/jardin-pergola-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Jardin de la kasbah avec pergolas bleues et vigne"></button><figcaption>Le jardin et ses pergolas</figcaption></figure>
+      <figure class="gallery-item" data-cat="vallee"><button type="button" data-full="images/region/champ-coquelicots-1440.webp" aria-label="Agrandir : Coquelicots au printemps"><img src="images/region/champ-coquelicots-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Champ de coquelicots rouges au bord de la vallée"></button><figcaption>Coquelicots au printemps</figcaption></figure>
+      <figure class="gallery-item" data-cat="cuisine"><button type="button" data-full="images/cuisine/petit-dejeuner-jardin-1440.webp" aria-label="Agrandir : Petit-déjeuner au jardin"><img src="images/cuisine/petit-dejeuner-jardin-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Petit-déjeuner servi dans le jardin"></button><figcaption>Petit-déjeuner au jardin</figcaption></figure>
+      <figure class="gallery-item is-wide" data-cat="randonnees"><button type="button" data-full="images/region/ksar-ruines-palmeraie-1440.webp" aria-label="Agrandir : Ruines d’un ksar"><img src="images/region/ksar-ruines-palmeraie-960.webp" width="960" height="614" loading="lazy" decoding="async" alt="Murs en ruine d’un ancien ksar au-dessus de la palmeraie"></button><figcaption>Ruines d’un ksar</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/salon-traditionnel-1440.webp" aria-label="Agrandir : Le salon traditionnel"><img src="images/kasbah/salon-traditionnel-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Salon traditionnel avec arc sculpté et banquettes"></button><figcaption>Le salon traditionnel</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/chambre-porte-bleue-1440.webp" aria-label="Agrandir : Porte bleue et arc sculpté"><img src="images/chambres/chambre-porte-bleue-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Chambre avec porte bleue et coin lavabo sous un arc"></button><figcaption>Porte bleue et arc sculpté</figcaption></figure>
+      <figure class="gallery-item" data-cat="vallee"><button type="button" data-full="images/region/village-falaises-1440.webp" aria-label="Agrandir : Maisons de terre et falaises"><img src="images/region/village-falaises-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Maisons en terre au pied de falaises aux couches ocre"></button><figcaption>Maisons de terre et falaises</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/aiguille-rocheuse-1440.webp" aria-label="Agrandir : Aiguilles rocheuses"><img src="images/region/aiguille-rocheuse-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Aiguille de roche ocre dominant un versant caillouteux"></button><figcaption>Aiguilles rocheuses</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/tizi-palmeraie-1440.webp" aria-label="Agrandir : La palmeraie de Tizi"><img src="images/region/tizi-palmeraie-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Palmiers et vieilles maisons de terre au-dessus de la palmeraie de Tizi"></button><figcaption>La palmeraie de Tizi</figcaption></figure>
+      <figure class="gallery-item" data-cat="randonnees"><button type="button" data-full="images/region/randonneurs-riviere-1440.webp" aria-label="Agrandir : Traversée de l’oued"><img src="images/region/randonneurs-riviere-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Groupe de randonneurs traversant une large rivière peu profonde"></button><figcaption>Traversée de l’oued</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/salle-eau-douche-1440.webp" aria-label="Agrandir : Salle d’eau"><img src="images/chambres/salle-eau-douche-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Salle d’eau avec douche et toilettes"></button><figcaption>Salle d’eau</figcaption></figure>
+      <figure class="gallery-item" data-cat="chambres"><button type="button" data-full="images/chambres/lavabo-miroir-bleu-1440.webp" aria-label="Agrandir : Lavabo et miroir en fer forgé"><img src="images/chambres/lavabo-miroir-bleu-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Lavabo bleu et miroir en fer forgé"></button><figcaption>Lavabo et miroir en fer forgé</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/escalier-pergola-1440.webp" aria-label="Agrandir : L’escalier sous la pergola"><img src="images/kasbah/escalier-pergola-480.webp" width="480" height="318" loading="lazy" decoding="async" alt="Escalier et allée ombragés par une pergola aux piliers bleus le long d’un mur en pisé"></button><figcaption>L’escalier sous la pergola</figcaption></figure>
+      <figure class="gallery-item" data-cat="kasbah"><button type="button" data-full="images/kasbah/salon-banquettes-1440.webp" aria-label="Agrandir : Coin salon"><img src="images/kasbah/salon-banquettes-480.webp" width="480" height="307" loading="lazy" decoding="async" alt="Banquettes basses et coussins fleuris autour d’une table basse"></button><figcaption>Coin salon</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Visionneuse -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse de photos" hidden>
+  <div class="lightbox-top">
+    <span id="lbCount" aria-live="polite"></span>
+    <button class="lb-btn" type="button" id="lbClose" aria-label="Fermer la visionneuse"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="lightbox-stage"><img id="lbImg" src="data:," alt=""></div>
+  <p class="lightbox-caption" id="lbCaption"></p>
+  <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Photo précédente"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+  <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Photo suivante"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+</div>
+
+<!-- ============================ AVIS BOOKING.COM ============================ -->
+<section class="section reviews" id="avis" aria-labelledby="avis-title">
+  <div class="wrap">
+    <div class="star-divider" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
+    <div class="section-head section-head--center section-head--tight reveal">
+      <p class="eyebrow">Avis</p>
+      <h2 class="title" id="avis-title">L’expérience de <em>nos voyageurs</em></h2>
+    </div>
+
+    <!--
+      NOTE BOOKING.COM — mise à jour manuelle
+      Cette note n’est PAS synchronisée automatiquement avec Booking.com.
+      1. Vérifiez la note et le nombre d’avis sur la page Booking.com.
+      2. Modifiez la note, le nombre d’avis et la date de vérification ci-dessous.
+      3. Retirez l’attribut « hidden » pour afficher le bloc.
+    -->
+    <p class="score reveal" hidden>
+      <span class="score-value">9,7</span>
+      <span>
+        <span class="score-label">Note Booking.com</span>
+        <span class="score-meta">Sur 10 · nombre d’avis à compléter · vérifiée le JJ/MM/AAAA</span>
+      </span>
+    </p>
+
+    <p class="muted reveal">Découvrez les avis de nos voyageurs sur Booking.com : ce sont eux qui racontent le mieux l’accueil de la kasbah.</p>
+    <a class="btn btn--cobalt reveal" href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html#tab-reviews" target="_blank" rel="noopener">Lire les avis et réserver</a>
+  </div>
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="eyebrow">Contact et accès</p>
+      <h2 class="title" id="contact-title">Une question ? <em>Parlons de votre séjour sur WhatsApp.</em></h2>
+      <p class="muted">Pour une réservation, une excursion ou un simple renseignement sur l’accès à la kasbah, écrivez-nous : nous vous répondons avec plaisir.</p>
+
+      <ul class="contact-list">
+        <li>
+          <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          <span><span class="label">WhatsApp et téléphone</span>
+            <a href="https://wa.me/212624419637?text=Bonjour%20Kasbah%20Abdou%2C%20j%E2%80%99aimerais%20avoir%20des%20informations%20sur%20un%20s%C3%A9jour." target="_blank" rel="noopener">+212 6 24 41 96 37</a>
+          </span>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-pin"/></svg>
+          <span><span class="label">Adresse</span>
+            Kasbah Abdou, Tizi Aït Ridi<br>près de Kelaat M’Gouna, province de Tinghir – Maroc<br>
+            <a href="https://maps.app.goo.gl/1fSrmQLe1N9DgbMM9" target="_blank" rel="noopener">Ouvrir l’itinéraire dans Google Maps</a>
+          </span>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-calendar"/></svg>
+          <span><span class="label">Réservation</span>
+            <a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" rel="noopener">Notre page Booking.com</a>
+          </span>
+        </li>
+      </ul>
+
+      <div class="contact-actions">
+        <a class="btn btn--whatsapp" href="https://wa.me/212624419637?text=Bonjour%20Kasbah%20Abdou%2C%20j%E2%80%99aimerais%20avoir%20des%20informations%20sur%20un%20s%C3%A9jour." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Écrire sur WhatsApp
+        </a>
+        <a class="btn btn--outline" href="tel:+212624419637"><svg aria-hidden="true"><use href="#i-phone"/></svg> Appeler</a>
+      </div>
+    </div>
+
+    <div class="map reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3415.828620836109!2d-6.1864843!3d31.1944316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdbcbd7794e8c12d%3A0xf8d92671ff51dafe!2sKasbah%20abdou!5e0!3m2!1sfr!2sma!4v1717430000000!5m2!1sfr!2sma"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+        title="Carte Google Maps : emplacement de la Kasbah Abdou à Tizi Aït Ridi, près de Kelaat M’Gouna"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ PIED DE PAGE ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#accueil">
+          <svg aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="brand-text"><span class="brand-name">Kasbah Abdou</span><span class="brand-sub">&amp; Abdou Trek</span></span>
+        </a>
+        <p>Maison d’hôtes familiale et randonnées guidées à Tizi Aït Ridi, près de Kelaat M’Gouna, dans la Vallée des Roses.</p>
+      </div>
+      <div>
+        <h2>Kasbah Abdou</h2>
+        <ul>
+          <li><a href="#kasbah">La Kasbah</a></li>
+          <li><a href="#chambres">Nos chambres</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="https://www.booking.com/hotel/ma/kasbah-abdou-kelaat-mgouna.fr.html" target="_blank" rel="noopener">Réserver sur Booking.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Abdou Trek</h2>
+        <ul>
+          <li><a href="#excursions">Nos excursions</a></li>
+          <li><a href="https://wa.me/212624419637?text=Bonjour%20Abdou%20Trek%2C%20j%E2%80%99aimerais%20organiser%20une%20excursion%20pendant%20mon%20s%C3%A9jour.%20Pouvez-vous%20me%20conseiller%20%3F" target="_blank" rel="noopener">Organiser une excursion</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="https://wa.me/212624419637" target="_blank" rel="noopener">WhatsApp : <span class="nowrap">+212 6 24 41 96 37</span></a></li>
+          <li><a href="https://maps.app.goo.gl/1fSrmQLe1N9DgbMM9" target="_blank" rel="noopener">Google Maps</a></li>
+          <li>Tizi Aït Ridi, Kelaat M’Gouna, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Kasbah Abdou · Abdou Trek. Tous droits réservés.</p>
+      <p>Vallée des Roses · Maroc</p>
+    </div>
   </div>
 </footer>
 
-<script>
-// ─── NAVBAR SCROLL ───
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 80) { navbar.classList.add('scrolled'); }
-  else { navbar.classList.remove('scrolled'); }
-}, { passive: true });
+<a class="wa-float" href="https://wa.me/212624419637?text=Bonjour%20Kasbah%20Abdou%2C%20j%E2%80%99aimerais%20avoir%20des%20informations%20sur%20un%20s%C3%A9jour." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+  <svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span>
+</a>
 
-// ─── HERO BG ───
-window.addEventListener('load', () => {
-  const bg = document.getElementById('heroBg');
-  if (bg) { bg.classList.add('loaded'); }
-});
-
-// ─── SCROLL REVEAL ───
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
-  revealObserver.observe(el);
-});
-
-// ─── LIGHTBOX ───
-const galleryImages = [
-  { src: 'photos/file_00000000536c720aa78750f6b09c7fe2.png', cap: 'Façade de la Kasbah Abdou' },
-  { src: 'photos/20746.png', cap: 'Cérémonie du thé à la menthe' },
-  { src: 'photos/20878.png', cap: 'Architecture berbère authentique' },
-  { src: 'photos/21102.jpg', cap: 'Salon traditionnel' },
-  { src: 'photos/20260516_172509.jpg.jpeg', cap: 'Chambre avec décor berbère' },
-  { src: 'photos/20756.png', cap: 'Petit-déjeuner traditionnel marocain' },
-  { src: 'photos/20260516_172549.jpg.jpeg', cap: 'Vallée des Roses' },
-  { src: 'photos/20260516_172214.jpg.jpeg', cap: 'Vallée des Roses' },
-  { src: 'photos/20260516_172128.png', cap: 'Vallée des Roses' },
-  { src: 'photos/', cap: 'Pergola et jardin' },
-  { src: 'photos/', cap: 'Vue sur les montagnes de l\'Atlas' },
-];
-let currentLightboxIndex = 0;
-
-function openLightbox(index) {
-  currentLightboxIndex = index;
-  const lb = document.getElementById('lightbox');
-  const img = document.getElementById('lightboxImg');
-  const cap = document.getElementById('lightboxCaption');
-  img.src = galleryImages[index].src;
-  img.alt = galleryImages[index].cap;
-  cap.textContent = galleryImages[index].cap;
-  lb.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeLightbox() {
-  document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
-}
-function lightboxNav(dir) {
-  currentLightboxIndex = (currentLightboxIndex + dir + galleryImages.length) % galleryImages.length;
-  openLightbox(currentLightboxIndex);
-}
-document.getElementById('lightbox').addEventListener('click', (e) => {
-  if (e.target === e.currentTarget) closeLightbox();
-});
-document.addEventListener('keydown', (e) => {
-  const lb = document.getElementById('lightbox');
-  if (!lb.classList.contains('open')) return;
-  if (e.key === 'Escape') closeLightbox();
-  if (e.key === 'ArrowLeft') lightboxNav(-1);
-  if (e.key === 'ArrowRight') lightboxNav(1);
-});
-
-// ─── MOBILE MENU ───
-function openMobileMenu() {
-  document.getElementById('mobile-menu').classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeMobileMenu() {
-  document.getElementById('mobile-menu').classList.remove('open');
-  document.body.style.overflow = '';
-}
-
-// ─── SMOOTH ANCHOR SCROLL ───
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', (e) => {
-    const target = document.querySelector(anchor.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      const offset = 80;
-      const top = target.getBoundingClientRect().top + window.scrollY - offset;
-      window.scrollTo({ top, behavior: 'smooth' });
-    }
-  });
-});
-</script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
