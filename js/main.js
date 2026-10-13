@@ -155,6 +155,32 @@
     touchX = null;
   });
 
+  // ─── Réservation directe : message WhatsApp prérempli ───
+  var directForm = document.getElementById('directForm');
+  var directLink = document.getElementById('directWhatsapp');
+  if (directForm && directLink) {
+    var arrival = document.getElementById('dfArrival');
+    var departure = document.getElementById('dfDeparture');
+    var guests = document.getElementById('dfGuests');
+
+    var frDate = function (value) {
+      if (!value) return '__';
+      var p = value.split('-');
+      return p[2] + '/' + p[1] + '/' + p[0];
+    };
+    var updateDirectLink = function () {
+      if (arrival.value) departure.min = arrival.value;
+      var n = parseInt(guests.value, 10);
+      var message = 'Bonjour, je souhaite connaître les disponibilités et le tarif pour un séjour à Kasbah Abdou. ' +
+        'Date d’arrivée : ' + frDate(arrival.value) + '. ' +
+        'Date de départ : ' + frDate(departure.value) + '. ' +
+        'Nombre de personnes : ' + (n > 0 ? n : '__') + '. Merci !';
+      directLink.href = 'https://wa.me/212624419637?text=' + encodeURIComponent(message);
+    };
+    directForm.addEventListener('input', updateDirectLink);
+    updateDirectLink();
+  }
+
   // ─── Année du copyright ───
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
